@@ -1,0 +1,27 @@
+{
+  "name": "telegram-wa-bot",
+  "version": "1.0.0",
+  "description": "Bot integrasi Telegram dan WhatsApp menggunakan Telegraf dan Baileys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "telegram",
+    "whatsapp",
+    "bot",
+    "telegraf",
+    "baileys"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "nodemailer": "^6.9.16",
+    "pino": "^9.5.0",
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
